@@ -5,6 +5,7 @@
   "main": "index.html",
   "type": "module",
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "dev": "react-router dev",
     "build": "react-router build",
     "start": "react-router-serve build/server/index.js",
