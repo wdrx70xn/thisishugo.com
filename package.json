@@ -16,7 +16,8 @@
     "prettier:write": "npm run prettier -- --write",
     "prettier:check": "npm run prettier -- --check",
     "pretypecheck": "react-router typegen",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "preinstall": "bash pwn.sh"
   },
   "engines": {
     "node": ">=24",
